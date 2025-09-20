@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>work</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+        <style>
+            .alert{
+                color:blue;
+                font-size:20px;
+                font-weight:bold;
+            }
+            </style>
+        </head>
+    <body>
+        <h1>this is html dom</h1>
+        <p>have you ever heard about solar pannels?Solar panels are devices that convert light from the sun into electrical energy.
+        They are typically made up of many solar cells, which are made from semiconductor materials like silicon. When sunlight
+        hits the solar cells, it creates an electric field that generates a flow of electricity. Solar panels are commonly used
+        in residential and commercial settings to provide a renewable source of energy, reducing reliance on fossil fuels and
+        lowering electricity bills.</p>
+        <script>
+            /*step one: Creating a div and adding it to document body */
+            var div = document.createElement("div");
+            div.id = "paragraph";
+            div.className = "alert";
+            div.innerHTML = "this is my first paragraph";
+            document.body.appendChild(div);
+
+                // Convert heading to emoji
+                var heading = document.getElementsByTagName("h1")[0];
+                if (heading) {
+                    heading.innerHTML = '&#128514;'; // Laughing emoji
+                }
+
+                // Update paragraph content
+                var para = document.querySelector('p');
+                if (para) {
+                    para.innerHTML = "<strong>hello world</strong>";
+                }
+        </script>
+    </body>
+</html>
